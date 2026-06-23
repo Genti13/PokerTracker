@@ -1,0 +1,6 @@
+{
+  "name": "Poker Chips Tracker",
+  "description": "A responsive, mobile-friendly tracker for live poker chips, managing players, blinds, bets, custom actions, and pot distributions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

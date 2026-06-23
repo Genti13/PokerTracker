@@ -1,0 +1,31 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# === CAPACITOR & NATIVE PLATFORMS ===
+
+# Herramienta de generación de recursos (Capacitor Assets)
+.assets-cache/
+
+# Android específico
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+android/*.iml
+android/app/*.iml
+
+# iOS específico
+ios/DerivedData/
+ios/Pods/
+ios/Podfile.lock
+ios/App/build/
+ios/App/Development.xcconfig
